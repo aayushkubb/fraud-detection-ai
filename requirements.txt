@@ -11,3 +11,5 @@ accelerate
 sentence-transformers
 jupyter
 notebook
+huggingface-hub
+bitsandbytes
