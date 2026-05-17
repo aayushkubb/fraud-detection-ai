@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Env
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# DS Store
+.DS_Store
+
+# Models
+*.pt
+*.pth
+*.bin
+
+# Logs
+logs/
+
+# Large datasets
+data/creditcard_csv.csv
+data/*.json
